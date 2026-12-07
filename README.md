@@ -1,6 +1,6 @@
 # RTL schematic editor
 
-An offline, in-browser editor for nested digital-block schematics. Open the [live app](https://haiminhtruongisavailable.github.io/schematic/) — no account, no install. Two built-in designs are in the dropdown: **CORDIC chip** (top, pu, cu) and **D2D hop adapter** (11 views). Your work stays in *your* browser (`localStorage`) or in a `.schematic.json` file you save yourself. Nothing is sent to a server.
+An offline, in-browser editor for nested digital-block schematics. Open the [live app](https://haiminhtruongisavailable.github.io/schematic/) — no account, no install. Three built-in designs are in the dropdown: **CORDIC chip** (top, pu, cu), **D2D hop adapter** (11 views), and **BP+OSD receiver**. Your work stays in *your* browser (`localStorage`) or in a `.schematic.json` file you save yourself. Nothing is sent to a server.
 
 ## Main controls
 
